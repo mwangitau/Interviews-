@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality Marshal Interview Sheet - Kiryan Energy Ltd</title>
+    <style>
+        @media print {
+            body { margin: 0; padding: 15px; }
+            .no-print { display: none; }
+            .page-break { page-break-before: always; }
+            table { page-break-inside: avoid; }
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #dd1d21;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            color: #dd1d21;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        
+        .header .company-info {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            background: #dd1d21;
+            color: white;
+            padding: 10px 15px;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .candidate-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+        }
+        
+        .form-group input {
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 5px 0;
+            font-size: 14px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        
+        table th {
+            background: #f0f0f0;
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #ddd;
+            font-size: 13px;
+        }
+        
+        table td {
+            padding: 8px 10px;
+            border: 1px solid #ddd;
+            font-size: 13px;
+        }
+        
+        .scoring-scale {
+            background: #f9f9f9;
+            border-left: 4px solid #dd1d21;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .scoring-scale h3 {
+            color: #dd1d21;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        
+        .scoring-scale ul {
+            margin-left: 20px;
+        }
+        
+        .scoring-scale li {
+            margin: 5px 0;
+            font-size: 13px;
+        }
+        
+        .question-block {
+            background: #fafafa;
+            border: 1px solid #e0e0e0;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        
+        .question-block h4 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        
+        .look-for {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 13px;
+        }
+        
+        .criteria-list {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        
+        .criteria-list li {
+            margin: 5px 0;
+            font-size: 12px;
+        }
+        
+        .score-box {
+            display: flex;
+            gap: 20px;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px dashed #ccc;
+        }
+        
+        .score-input {
+            font-weight: bold;
+        }
+        
+        .score-input span {
+            color: #dd1d21;
+        }
+        
+        .comments-box {
+            flex: 1;
+        }
+        
+        .comments-box textarea {
+            width: 100%;
+            border: 1px solid #ddd;
+            padding: 8px;
+            min-height: 60px;
+            font-family: inherit;
+            font-size: 12px;
+        }
+        
+        .summary-table {
+            margin: 20px 0;
+        }
+        
+        .summary-table td {
+            font-weight: bold;
+        }
+        
+        .interpretation-box {
+            background: #e8f5e9;
+            border: 2px solid #4caf50;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .recommendation-boxes {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin: 15px 0;
+        }
+        
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            background: white;
+        }
+        
+        .checkbox-group input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+        }
+        
+        .signature-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .signature-box {
+            border: 1px solid #ddd;
+            padding: 15px;
+            min-height: 100px;
+        }
+        
+        .signature-box label {
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .signature-line {
+            border-bottom: 1px solid #333;
+            margin: 20px 0 10px 0;
+        }
+        
+        .print-button {
+            background: #dd1d21;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin: 20px 0;
+            display: block;
+            width: 100%;
+        }
+        
+        .print-button:hover {
+            background: #b91519;
+        }
+        
+        .weight-badge {
+            background: #ffc107;
+            color: #333;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <button class="print-button no-print" onclick="window.print()">🖨️ Print to PDF</button>
+    
+    <div class="container">
+        <div class="header">
+            <h1>QUALITY MARSHAL INTERVIEW SHEET & MARKING SCHEME</h1>
+            <div class="company-info">
+                <strong>Kiryan Energy Ltd</strong> | Shell Mangu Road Service Station<br>
+                Position: Quality Marshal (QM)
+            </div>
+        </div>
+
+        <!-- CANDIDATE DETAILS -->
+        <div class="section">
+            <div class="section-title">CANDIDATE DETAILS</div>
+            <div class="candidate-details">
+                <div class="form-group">
+                    <label>Full Name:</label>
+                    <input type="text">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number:</label>
+                    <input type="text">
+                </div>
+                <div class="form-group">
+                    <label>Email Address:</label>
+                    <input type="text">
+                </div>
+                <div class="form-group">
+                    <label>Current/Last Employer:</label>
+                    <input type="text">
+                </div>
+                <div class="form-group">
+                    <label>Relevant Experience (Years):</label>
+                    <input type="text">
+                </div>
+                <div class="form-group">
+                    <label>Interview Date:</label>
+                    <input type="text">
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Interview Panel:</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <!-- SCORING GUIDE -->
+        <div class="section">
+            <div class="section-title">SCORING GUIDE</div>
+            <div class="scoring-scale">
+                <h3>Rating Scale (1-5 per question)</h3>
+                <ul>
+                    <li><strong>5 – Excellent:</strong> Clear, confident, practical examples; shows strong understanding and initiative</li>
+                    <li><strong>4 – Very Good:</strong> Good understanding with relevant examples; minor gaps only</li>
+                    <li><strong>3 – Satisfactory:</strong> Basic understanding; answers acceptable but lack depth</li>
+                    <li><strong>2 – Below Expectations:</strong> Vague answers; limited understanding or relevance</li>
+                    <li><strong>1 – Unsatisfactory:</strong> No understanding; irrelevant or concerning responses</li>
+                </ul>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Section</th>
+                        <th>Questions</th>
+                        <th>Max Points</th>
+                        <th>Weight</th>
+                        <th>Weighted Max</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A. Attitude & Learning</td>
+                        <td>3</td>
+                        <td>15</td>
+                        <td>20%</td>
+                        <td>3.0</td>
+                    </tr>
+                    <tr>
+                        <td>B. Customer Service</td>
+                        <td>3</td>
+                        <td>15</td>
+                        <td>25%</td>
+                        <td>3.75</td>
+                    </tr>
+                    <tr>
+                        <td>C. Safety Awareness</td>
+                        <td>3</td>
+                        <td>15</td>
+                        <td>25%</td>
+                        <td>3.75</td>
+                    </tr>
+                    <tr>
+                        <td>D. Operations & Responsibility</td>
+                        <td>3</td>
+                        <td>15</td>
+                        <td>15%</td>
+                        <td>2.25</td>
+                    </tr>
+                    <tr>
+                        <td>E. Trainability & Teamwork</td>
+                        <td>3</td>
+                        <td>15</td>
+                        <td>10%</td>
+                        <td>1.5</td>
+                    </tr>
+                    <tr>
+                        <td>F. Practical Scenarios</td>
+                        <td>2</td>
+                        <td>10</td>
+                        <td>5%</td>
+                        <td>0.75</td>
+                    </tr>
+                    <tr style="background: #f0f0f0; font-weight: bold;">
+                        <td>TOTAL</td>
+                        <td>17</td>
+                        <td>85</td>
+                        <td>100%</td>
+                        <td>15.0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="page-break"></div>
+
+        <!-- SECTION A -->
+        <div class="section">
+            <div class="section-title">SECTION A: ATTITUDE & LEARNING ABILITY <span class="weight-badge">Weight: 20%</span></div>
+            
+            <div class="question-block">
+                <h4>Q1. Why are you interested in the Quality Marshal role at a Shell service station?</h4>
+                <div class="look-for"><strong>Look for:</strong> Genuine interest, understanding of role importance, career motivation</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Shows passion for customer service and safety; understands Shell brand value; clear career goals</li>
+                    <li><strong>4:</strong> Good interest with specific reasons; mentions service or quality aspects</li>
+                    <li><strong>3:</strong> General interest in job; basic understanding of role</li>
+                    <li><strong>2:</strong> Vague reasons; primarily focused on salary only</li>
+                    <li><strong>1:</strong> No clear interest or inappropriate reasons</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q2. What do you think quality customer service means in a fuel station environment?</h4>
+                <div class="look-for"><strong>Look for:</strong> Understanding of speed, accuracy, safety, cleanliness, courtesy</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Mentions 4+ elements (speed, accuracy, safety, cleanliness, friendliness) with examples</li>
+                    <li><strong>4:</strong> Covers 3 key elements clearly</li>
+                    <li><strong>3:</strong> Mentions 2 elements (e.g., being polite and fast)</li>
+                    <li><strong>2:</strong> Vague understanding; single element only</li>
+                    <li><strong>1:</strong> No clear understanding of service quality</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q3. This role requires learning Shell standards from scratch. How do you normally learn new tasks?</h4>
+                <div class="look-for"><strong>Look for:</strong> Learning strategies, asking questions, practice, attention to detail</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Clear learning process; mentions observation, asking questions, practice, taking notes</li>
+                    <li><strong>4:</strong> Good approach with 2-3 learning methods</li>
+                    <li><strong>3:</strong> Basic approach (e.g., "I listen and try")</li>
+                    <li><strong>2:</strong> Passive approach; relies on others heavily</li>
+                    <li><strong>1:</strong> No clear learning strategy or resistant attitude</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right; font-weight: bold; margin-top: 15px;">
+                Section A Total: ____ / 15 × 0.20 = ____ / 3.0
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <!-- SECTION B -->
+        <div class="section">
+            <div class="section-title">SECTION B: CUSTOMER SERVICE <span class="weight-badge">Weight: 25%</span></div>
+            
+            <div class="question-block">
+                <h4>Q4. Describe how you would welcome and assist a customer at a service station.</h4>
+                <div class="look-for"><strong>Look for:</strong> Greeting, eye contact, asking needs, offering help, friendliness</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Complete approach with greeting, needs assessment, proactive help, positive language</li>
+                    <li><strong>4:</strong> Good approach covering 3+ service elements</li>
+                    <li><strong>3:</strong> Basic greeting and asking what customer needs</li>
+                    <li><strong>2:</strong> Minimal interaction; waits for customer to speak first</li>
+                    <li><strong>1:</strong> No clear service approach or unfriendly attitude</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q5. How would you handle a difficult or angry customer politely?</h4>
+                <div class="look-for"><strong>Look for:</strong> Staying calm, listening, empathy, finding solutions, escalation when needed</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Shows empathy, active listening, de-escalation techniques, knows when to escalate</li>
+                    <li><strong>4:</strong> Good approach with calmness and solution focus</li>
+                    <li><strong>3:</strong> Basic understanding: stay calm and apologize</li>
+                    <li><strong>2:</strong> Defensive or passive response</li>
+                    <li><strong>1:</strong> Argues back or avoids the situation</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q6. What personal habits help you give good service?</h4>
+                <div class="look-for"><strong>Look for:</strong> Punctuality, cleanliness, positive attitude, communication, reliability</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Lists 4+ relevant habits with specific examples of how they help</li>
+                    <li><strong>4:</strong> Names 3 good habits with some context</li>
+                    <li><strong>3:</strong> Mentions 2 basic habits (e.g., being on time, being clean)</li>
+                    <li><strong>2:</strong> Vague or only one habit mentioned</li>
+                    <li><strong>1:</strong> No relevant habits or poor self-awareness</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right; font-weight: bold; margin-top: 15px;">
+                Section B Total: ____ / 15 × 0.25 = ____ / 3.75
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <!-- SECTION C -->
+        <div class="section">
+            <div class="section-title">SECTION C: SAFETY AWARENESS <span class="weight-badge">Weight: 25%</span></div>
+            
+            <div class="question-block">
+                <h4>Q7. Why is safety important at a fuel station?</h4>
+                <div class="look-for"><strong>Look for:</strong> Fire risk, chemical hazards, protecting customers and staff, preventing accidents</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Comprehensive understanding: fire risk, environmental hazards, protecting people, legal responsibility</li>
+                    <li><strong>4:</strong> Mentions 3 safety reasons clearly</li>
+                    <li><strong>3:</strong> Basic understanding: fire risk and protecting people</li>
+                    <li><strong>2:</strong> Vague awareness; single reason only</li>
+                    <li><strong>1:</strong> No real understanding of fuel station hazards</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q8. If you saw a customer smoking or using a phone near fuel pumps, what would you do?</h4>
+                <div class="look-for"><strong>Look for:</strong> Immediate intervention, polite but firm approach, safety priority</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Immediate polite intervention, explains danger, offers alternative (smoking area), involves supervisor if needed</li>
+                    <li><strong>4:</strong> Quick polite action to stop behavior with explanation</li>
+                    <li><strong>3:</strong> Would ask customer to stop but hesitant approach</li>
+                    <li><strong>2:</strong> Would tell someone else instead of acting directly</li>
+                    <li><strong>1:</strong> Ignores it or confrontational approach</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q9. Are you comfortable stopping unsafe actions even when customers resist? Explain.</h4>
+                <div class="look-for"><strong>Look for:</strong> Confidence, assertiveness balanced with respect, safety priority over comfort</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Confident, gives example, understands it's non-negotiable, polite but firm</li>
+                    <li><strong>4:</strong> Shows willingness and understanding of importance</li>
+                    <li><strong>3:</strong> Says yes but shows hesitation or uncertainty</li>
+                    <li><strong>2:</strong> Uncomfortable or would defer to others</li>
+                    <li><strong>1:</strong> Would not intervene or inappropriate approach</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right; font-weight: bold; margin-top: 15px;">
+                Section C Total: ____ / 15 × 0.25 = ____ / 3.75
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <!-- SECTION D -->
+        <div class="section">
+            <div class="section-title">SECTION D: OPERATIONS & RESPONSIBILITY <span class="weight-badge">Weight: 15%</span></div>
+            
+            <div class="question-block">
+                <h4>Q10. This role involves record keeping and checklists. How do you ensure accuracy?</h4>
+                <div class="look-for"><strong>Look for:</strong> Double-checking, attention to detail, systematic approach, understanding of importance</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Clear process: double-check, systematic approach, understands consequences of errors</li>
+                    <li><strong>4:</strong> Good practices like reviewing and being careful</li>
+                    <li><strong>3:</strong> Basic approach: "I check my work"</li>
+                    <li><strong>2:</strong> Relies on others to catch mistakes</li>
+                    <li><strong>1:</strong> No clear approach or doesn't see importance</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q11. How would you follow instructions for tasks you have never done before?</h4>
+                <div class="look-for"><strong>Look for:</strong> Asking questions, seeking clarification, step-by-step approach, confirming understanding</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Complete approach: listen carefully, ask questions, confirm understanding, practice if needed</li>
+                    <li><strong>4:</strong> Good approach with clarification and carefulness</li>
+                    <li><strong>3:</strong> Basic: "I would listen and try my best"</li>
+                    <li><strong>2:</strong> Passive or assumes understanding without checking</li>
+                    <li><strong>1:</strong> Guesses or resists asking for help</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q12. Have you ever handled responsibility where mistakes could cause loss or danger? Explain.</h4>
+                <div class="look-for"><strong>Look for:</strong> Relevant examples, understanding of accountability, careful approach</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Strong relevant example showing responsibility, awareness of consequences, careful approach</li>
+                    <li><strong>4:</strong> Good example with clear understanding of responsibility</li>
+                    <li><strong>3:</strong> Basic example of responsibility (e.g., handling money)</li>
+                    <li><strong>2:</strong> Weak example or doesn't understand the stakes</li>
+                    <li><strong>1:</strong> No examples or concerning attitude toward responsibility</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right; font-weight: bold; margin-top: 15px;">
+                Section D Total: ____ / 15 × 0.15 = ____ / 2.25
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <!-- SECTION E -->
+        <div class="section">
+            <div class="section-title">SECTION E: TRAINABILITY & TEAMWORK <span class="weight-badge">Weight: 10%</span></div>
+            
+            <div class="question-block">
+                <h4>Q13. How do you respond to correction or coaching from a supervisor?</h4>
+                <div class="look-for"><strong>Look for:</strong> Openness to feedback, learning mindset, appreciation for guidance, no defensiveness</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Welcomes feedback, gives example of learning from correction, growth mindset</li>
+                    <li><strong>4:</strong> Positive attitude toward feedback and coaching</li>
+                    <li><strong>3:</strong> Accepts feedback but neutral about it</li>
+                    <li><strong>2:</strong> Somewhat defensive or takes it personally</li>
+                    <li><strong>1:</strong> Resistant or argumentative toward feedback</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q14. Are you comfortable training others after you have learned a task? Give an example.</h4>
+                <div class="look-for"><strong>Look for:</strong> Patience, communication skills, willingness to share knowledge</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Enthusiastic with relevant example; shows patience and good communication</li>
+                    <li><strong>4:</strong> Willing and able with decent example</li>
+                    <li><strong>3:</strong> Willing but limited experience or confidence</li>
+                    <li><strong>2:</strong> Hesitant or prefers not to train others</li>
+                    <li><strong>1:</strong> Unwilling or poor attitude toward helping others</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q15. How do you work with people of different personalities or ages?</h4>
+                <div class="look-for"><strong>Look for:</strong> Flexibility, respect, adaptability, positive examples</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Shows flexibility and respect; gives strong example; values diversity</li>
+                    <li><strong>4:</strong> Good adaptability with positive attitude</li>
+                    <li><strong>3:</strong> Basic acceptance of differences</li>
+                    <li><strong>2:</strong> Shows some bias or discomfort with certain types</li>
+                    <li><strong>1:</strong> Inflexible or prejudiced attitudes</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right; font-weight: bold; margin-top: 15px;">
+                Section E Total: ____ / 15 × 0.10 = ____ / 1.5
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <!-- SECTION F -->
+        <div class="section">
+            <div class="section-title">SECTION F: PRACTICAL SCENARIOS <span class="weight-badge">Weight: 5%</span></div>
+            
+            <div class="question-block">
+                <h4>Q16. You notice the forecourt is dirty and staff are idle. What do you do?</h4>
+                <div class="look-for"><strong>Look for:</strong> Takes initiative, leads by example, delegates appropriately</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Takes immediate action, assigns tasks, leads by example, checks standards</li>
+                    <li><strong>4:</strong> Takes action and involves team</li>
+                    <li><strong>3:</strong> Would clean it themselves or tell someone</li>
+                    <li><strong>2:</strong> Would report to supervisor only</li>
+                    <li><strong>1:</strong> Would ignore or wait for instructions</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <h4>Q17. A customer complains but you are not sure of the correct procedure. What action do you take?</h4>
+                <div class="look-for"><strong>Look for:</strong> Listens to customer, seeks help appropriately, stays professional</div>
+                
+                <ul class="criteria-list">
+                    <li><strong>5:</strong> Acknowledges customer, apologizes for confusion, immediately gets supervisor, maintains professionalism</li>
+                    <li><strong>4:</strong> Gets help while keeping customer informed</li>
+                    <li><strong>3:</strong> Basic escalation to supervisor</li>
+                    <li><strong>2:</strong> Makes up answer or leaves customer waiting</li>
+                    <li><strong>1:</strong> Dismisses customer or becomes defensive</li>
+                </ul>
+                
+                <div class="score-box">
+                    <div class="score-input">Score: <span>____ / 5</span></div>
+                    <div class="comments-box">
+                        <label>Comments:</label>
+                        <textarea></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: right; font-weight: bold; margin-top: 15px;">
+                Section F Total: ____ / 10 × 0.05 = ____ / 0.75
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <!-- FINAL SCORING -->
+        <div class="section">
+            <div class="section-title">FINAL SCORING SUMMARY</div>
+            
+            <table class="summary-table">
+                <thead>
+                    <tr>
+                        <th>Section</th>
+                        <th>Raw Score</th>
+                        <th>Weight</th>
+                        <th>Weighted Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A. Attitude & Learning</td>
+                        <td>____ / 15</td>
+                        <td>20%</td>
+                        <td>____ / 3.0</td>
+                    </tr>
+                    <tr>
+                        <td>B. Customer Service</td>
+                        <td>____ / 15</td>
+                        <td>25%</td>
+                        <td>____ / 3.75</td>
+                    </tr>
+                    <tr>
+                        <td>C. Safety Awareness</td>
+                        <td>____ / 15</td>
+                        <td>25%</td>
+                        <td>____ / 3.75</td>
+                    </tr>
+                    <tr>
+                        <td>D. Operations & Responsibility</td>
+                        <td>____ / 15</td>
+                        <td>15%</td>
+                        <td>____ / 2.25</td>
+                    </tr>
+                    <tr>
+                        <td>E. Trainability & Teamwork</td>
+                        <td>____ / 15</td>
+                        <td>10%</td>
+                        <td>____ / 1.5</td>
+                    </tr>
+                    <tr>
+                        <td>F. Practical Scenarios</td>
+                        <td>____ / 10</td>
+                        <td>5%</td>
+                        <td>____ / 0.75</td>
+                    </tr>
+                    <tr style="background: #dd1d21; color: white; font-weight: bold;">
+                        <td>TOTAL WEIGHTED SCORE</td>
+                        <td>____ / 85</td>
+                        <td>100%</td>
+                        <td>____ / 15.0</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="interpretation-box">
+                <h3 style="color: #2e7d32; margin-bottom: 15px;">Final Score Interpretation</h3>
+                <table style="margin: 0;">
+                    <thead>
+                        <tr>
+                            <th>Score Range</th>
+                            <th>Rating</th>
+                            <th>Recommendation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="background: #c8e6c9;">
+                            <td>13.0 - 15.0</td>
+                            <td>Excellent</td>
+                            <td><strong>Strongly Recommend</strong> - Hire immediately</td>
+                        </tr>
+                        <tr style="background: #e8f5e9;">
+                            <td>11.0 - 12.9</td>
+                            <td>Very Good</td>
+                            <td><strong>Recommend</strong> - Strong candidate</td>
+                        </tr>
+                        <tr style="background: #fff9c4;">
+                            <td>9.0 - 10.9</td>
+                            <td>Good</td>
+                            <td><strong>Consider</strong> - Potential with training</td>
+                        </tr>
+                        <tr style="background: #ffe0b2;">
+                            <td>7.0 - 8.9</td>
+                            <td>Below Average</td>
+                            <td><strong>Reconsider</strong> - Significant gaps</td>
+                        </tr>
+                        <tr style="background: #ffcdd2;">
+                            <td>Below 7.0</td>
+                            <td>Poor</td>
+                            <td><strong>Not Suitable</strong> - Do not proceed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- QUALITATIVE ASSESSMENT -->
+        <div class="section">
+            <div class="section-title">QUALITATIVE ASSESSMENT</div>
+            
+            <div style="margin: 20px 0;">
+                <h4>Overall Impression</h4>
+                <div class="recommendation-boxes">
+                    <div class="checkbox-group">
+                        <strong>Attitude:</strong>
+                        <label><input type="checkbox"> Excellent</label>
+                        <label><input type="checkbox"> Good</label>
+                        <label><input type="checkbox"> Average</label>
+                        <label><input type="checkbox"> Poor</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <strong>Discipline:</strong>
+                        <label><input type="checkbox"> Excellent</label>
+                        <label><input type="checkbox"> Good</label>
+                        <label><input type="checkbox"> Average</label>
+                        <label><input type="checkbox"> Poor</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <strong>Safety Mindset:</strong>
+                        <label><input type="checkbox"> Excellent</label>
+                        <label><input type="checkbox"> Good</label>
+                        <label><input type="checkbox"> Average</label>
+                        <label><input type="checkbox"> Poor</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <strong>Communication:</strong>
+                        <label><input type="checkbox"> Excellent</label>
+                        <label><input type="checkbox"> Good</label>
+                        <label><input type="checkbox"> Average</label>
+                        <label><input type="checkbox"> Poor</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Key Strengths Identified:</label>
+                <textarea style="width: 100%; min-height: 80px; border: 1px solid #ddd; padding: 10px;"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Areas Requiring Development:</label>
+                <textarea style="width: 100%; min-height: 80px; border: 1px solid #ddd; padding: 10px;"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Red Flags (if any):</label>
+                <textarea style="width: 100%; min-height: 60px; border: 1px solid #ddd; padding: 10px;"></textarea>
+            </div>
+        </div>
+
+        <!-- FINAL RECOMMENDATION -->
+        <div class="section">
+            <div class="section-title">FINAL RECOMMENDATION</div>
+            
+            <div class="recommendation-boxes" style="grid-template-columns: 1fr;">
+                <div class="checkbox-group">
+                    <input type="checkbox" id="rec1">
+                    <label for="rec1"><strong>Strongly Recommend</strong> - Exceptional candidate, hire immediately</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="rec2">
+                    <label for="rec2"><strong>Recommend</strong> - Strong candidate, proceed to next stage</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="rec3">
+                    <label for="rec3"><strong>Consider with Conditions</strong> - Acceptable with specific training plan</label>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="rec4">
+                    <label for="rec4"><strong>Not Suitable</strong> - Does not meet minimum requirements</label>
+                </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 20px;">
+                <label>Conditional Recommendations or Additional Notes:</label>
+                <textarea style="width: 100%; min-height: 80px; border: 1px solid #ddd; padding: 10px;"></textarea>
+            </div>
+        </div>
+
+        <!-- SIGN-OFF -->
+        <div class="section">
+            <div class="section-title">INTERVIEW PANEL SIGN-OFF</div>
+            
+            <div class="signature-section">
+                <div class="signature-box">
+                    <label>Panel Member 1:</label>
+                    <input type="text" placeholder="Name" style="width: 100%; margin: 10px 0; border: none; border-bottom: 1px solid #333; padding: 5px 0;">
+                    <div class="signature-line"></div>
+                    <small>Signature</small>
+                    <input type="text" placeholder="Date" style="width: 100%; margin-top: 10px; border: none; border-bottom: 1px solid #333; padding: 5px 0;">
+                </div>
+                
+                <div class="signature-box">
+                    <label>Panel Member 2:</label>
+                    <input type="text" placeholder="Name" style="width: 100%; margin: 10px 0; border: none; border-bottom: 1px solid #333; padding: 5px 0;">
+                    <div class="signature-line"></div>
+                    <small>Signature</small>
+                    <input type="text" placeholder="Date" style="width: 100%; margin-top: 10px; border: none; border-bottom: 1px solid #333; padding: 5px 0;">
+                </div>
+                
+                <div class="signature-box">
+                    <label>HR Representative:</label>
+                    <input type="text" placeholder="Name" style="width: 100%; margin: 10px 0; border: none; border-bottom: 1px solid #333; padding: 5px 0;">
+                    <div class="signature-line"></div>
+                    <small>Signature</small>
+                    <input type="text" placeholder="Date" style="width: 100%; margin-top: 10px; border: none; border-bottom: 1px solid #333; padding: 5px 0;">
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; padding: 20px; background: #f5f5f5; border-left: 4px solid #dd1d21; font-size: 12px; color: #666;">
+            <em>This interview assessment aligns with Shell Retail Standards, HSSE requirements, and Kiryan Energy Ltd operational expectations. All scoring must be objective and free from bias.</em>
+        </div>
+    </div>
+
+    <button class="print-button no-print" onclick="window.print()" style="margin-top: 20px;">🖨️ Print to PDF</button>
+</body>
+</html
